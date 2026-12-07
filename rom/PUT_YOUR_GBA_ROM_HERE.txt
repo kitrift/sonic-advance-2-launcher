@@ -1,0 +1,11 @@
+PUT_YOUR_GBA_ROM_HERE.txt
+
+Place your legally obtained Sonic Advance 2 GBA ROM in this "rom" folder.
+
+Supported images:
+  - USA (A2NE), Europe (A2NP) and Japan (A2NJ) dumps (16 MB);
+  - fan translations and ROM hacks with a "SONIC ADVANCE" title or a
+    16 MB image size.
+
+The file name does not matter; the launcher auto-detects the best ROM.
+Only use a ROM you legally own. Do not share or distribute game images.
